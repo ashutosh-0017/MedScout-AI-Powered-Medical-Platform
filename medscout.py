@@ -348,11 +348,7 @@ def login():
                         st.query_params['user'] = new_username
                         st.rerun()
 
-    st.markdown("""
-    <div style="text-align:center; margin-top:3rem; color:#475569 !important; font-size:0.85rem;">
-        Demo account: <strong style="color:#64748b !important;">admin</strong> / <strong style="color:#64748b !important;">password123</strong>
-    </div>""", unsafe_allow_html=True)
-
+   
 
 def logout():
     st.session_state['authenticated'] = False

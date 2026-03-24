@@ -1,0 +1,1 @@
+# MedScout-AI-Powered-Medical-Platform
